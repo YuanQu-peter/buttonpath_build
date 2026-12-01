@@ -8,11 +8,11 @@ Each release has a permanent game link. The Gold link serves the latest Gold bui
 | Alpha | [`alpha_build/`](alpha_build/) | 2026-10-20 release from Team200 `1014534` |
 | Beta progress check | [`beta_progress_check_build/`](beta_progress_check_build/) | 2026-11-03 release from Team200 `80f2261` |
 | Beta | [`beta_build/`](beta_build/) | 2026-11-10 release from Team200 `57a6a13` |
-| Gold | [`gold_build/`](gold_build/) | 2026-12-01 release from Team200 `c73b70e` |
+| Gold | [`gold_build/`](gold_build/) | 2026-12-01 release from Team200 `667f9f2` |
 
 ## Play the Gold build
 
-[Play the ten-level Gold build](https://yuanqu-peter.github.io/buttonpath_build/gold_build/). Drag placed commands between buttons, review the last attempt’s trail, or ask for a hint after three failed runs. The release also updates star-rating feedback and simplifies Level 10.
+[Play the ten-level Gold build](https://yuanqu-peter.github.io/buttonpath_build/gold_build/). In the updated Level 4 tutorial, you can place Jump or Speed Up on the starting button and try a run before placing the platform.
 
 See the [release record](gold_build/README.md) and [file checksums](gold_build/build-manifest.json).
 
