@@ -1,25 +1,25 @@
 {
   "source_repository": "https://github.com/Firemanwolf/Team200",
-  "source_commit": "9a11d0b34c4acb1f38b2a2f24727ea15da933c44",
-  "release_date": "2026-11-17",
+  "source_commit": "c73b70e03dc88e43fcce570ee4d0fff75d16f3e3",
+  "release_date": "2026-12-01",
   "unity_version": "6000.3.22f1",
   "level_count": 10,
   "files": {
     "Build/Web.data": {
-      "size": 12504266,
-      "sha256": "ae5b667794cd91954b055b08d4345a8a5f02d589f4c873d6dfb24a0848a2cfd5"
+      "size": 12516669,
+      "sha256": "b53a807b68cd4edd056e339a5d14ea9d3144d04e72d9f49eafd122edd165c38f"
     },
     "Build/Web.framework.js": {
-      "size": 465347,
-      "sha256": "fd64d76024bce8c6d2a93e4e9de7aed43355402cd9d230ec34d48e7ecf74e8e8"
+      "size": 465530,
+      "sha256": "68c6c3bb255ce034c6dc29d3841d0d3cee2ce5a39a0ec67e163ce4e226a7e526"
     },
     "Build/Web.loader.js": {
       "size": 26983,
-      "sha256": "5724f4db0df8ee0b104f5b49c7defc3fa322fc661496bc3fb8b7db81c75ebb6c"
+      "sha256": "d132ab8cad532786a2270f21fad0cba046d372d4de8f0f62c70be6de83a069e3"
     },
     "Build/Web.wasm": {
-      "size": 47028605,
-      "sha256": "3a29e6ac02397649542bfea1e38e5e9b6d5e1bf06b0c3e18bdcf949aa3acf1e4"
+      "size": 47106551,
+      "sha256": "c013165ff2a5fb2786441fe56b0117f8368359375fce25bca61e7b7ced27d793"
     },
     "index.html": {
       "size": 3768,

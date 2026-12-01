@@ -2,12 +2,10 @@
 
 [Play ButtonPath](https://yuanqu-peter.github.io/buttonpath_build/gold_build/). Choose any of the ten levels directly from the title-screen grid.
 
-Released November 17, 2026, using Unity 6000.3.22f1 and the ButtonPathTouch template from [Team200 commit `9a11d0b`](https://github.com/Firemanwolf/Team200/commit/9a11d0b34c4acb1f38b2a2f24727ea15da933c44).
+Released December 1, 2026, using Unity 6000.3.22f1 and the ButtonPathTouch template from [Team200 commit `c73b70e`](https://github.com/Firemanwolf/Team200/commit/c73b70e03dc88e43fcce570ee4d0fff75d16f3e3).
 
-Includes the ten-level campaign and completion stars from Beta, plus cyan moving-platform ghost previews in Levels 7, 8 and 10, a separate current-run timer, direction-neutral lightning-bolt Speed Up and Dash icons, revised Level 1 star-rating guidance, and the Reverse combo explanation. The [build manifest](build-manifest.json) records the size and SHA-256 checksum of every game file.
+You can now drag placed commands between buttons and preview commands on hover. A dashed trail shows the character’s last attempt. After three failed runs, you can choose a hint from a two-star solution. The completion panel shows the three-star time target, and Level 10 has a simpler layout and inventory.
 
-Validation: all 29 existing simulation checks passed, and the Unity WebGL build completed successfully from the clean source revision. Source files and project settings were unchanged after building.
+All 32 simulation checks passed during the WebGL build. Desktop Chrome loaded the ten-level menu and opened the first Jump tutorial after selecting Level 1. The check recorded no browser errors.
 
-Browser check: the ten-level menu and Levels 7, 8 and 10 loaded in desktop Chrome. Moving-platform placement displayed cyan previews in those levels; the run timer, lightning icons and Reverse guide rendered. No browser console errors were observed during these checks. Full campaign completion and physical phone testing were not repeated for this release.
-
-The build uses uncompressed WebGL assets and no WebGL threads, matching the previous GitHub Pages releases. Earlier version directories and the original root game remain unchanged.
+The [build manifest](build-manifest.json) records the size and SHA-256 checksum of each game file.
